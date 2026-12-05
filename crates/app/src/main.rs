@@ -17,7 +17,7 @@ enum Message {
 
 fn update(value: &mut u64, message: Message) {
     match message {
-        Message::Increment => *value += 1,
+        Message::Increment => *value = sdk::add(*value, 1),
     }
 }
 

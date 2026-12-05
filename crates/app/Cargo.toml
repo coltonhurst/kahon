@@ -10,3 +10,4 @@ license.workspace = true
 
 [dependencies]
 iced = "0.14.0"
+sdk = { path = "../sdk" }

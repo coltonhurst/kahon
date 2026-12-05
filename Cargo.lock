@@ -80,6 +80,7 @@ name = "app"
 version = "0.1.0"
 dependencies = [
  "iced",
+ "sdk",
 ]
 
 [[package]]
@@ -2437,6 +2438,10 @@ dependencies = [
  "smithay-client-toolkit 0.19.2",
  "tiny-skia",
 ]
+
+[[package]]
+name = "sdk"
+version = "0.1.0"
 
 [[package]]
 name = "self_cell"
