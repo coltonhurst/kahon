@@ -1,0 +1,10 @@
+# Ignore extensionless files
+*
+!*/
+!*.*
+
+# macOS
+.DS_Store
+
+# Rust
+/target

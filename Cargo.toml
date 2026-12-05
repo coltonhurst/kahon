@@ -1,0 +1,11 @@
+[package]
+name = "kahon"
+version = "0.1.0"
+authors = ["Colton Hurst <colton@coltonhurst.com>"]
+edition = "2024"
+description = "a small app for storing files in an encrypted box"
+readme = "README.md"
+repository = "https://github.com/coltonhurst/kahon"
+license = "AGPL-3.0-only"
+
+[dependencies]
