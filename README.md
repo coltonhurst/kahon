@@ -1,3 +1,3 @@
 # kahon
 
-a small app for storing files in an encrypted box
+A small app for storing files in an encrypted box.
